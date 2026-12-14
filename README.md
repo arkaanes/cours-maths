@@ -22,7 +22,7 @@ Dépôt de travail de Claude (projet « Maths ») : cours rédigés (`mNN-nom/co
 | m05 | Anneaux | [`05_anneaux.pdf`](https://drive.google.com/file/d/1D3ZlO9ZZWf2-Ab7uDM7VWAyhRlXirdaa/view) | |
 | m06 | Polynômes d'endomorphisme | [`06_polendo.pdf`](https://drive.google.com/file/d/1ZFjoyWrUvCT0y2AHC5Me3BFX7vQEseyx/view) ; spécial : [`06_polendo_en_pyjama.pdf`](https://drive.google.com/file/d/1C5aMc0KMpj1xc9Ywa67Bwwm-V1biVZ01/view) | |
 | m07 | Éléments propres | [`07_eltspropres.pdf`](https://drive.google.com/file/d/1nKWSM8cmDvnCk_PkRVEsy7gcUuloXKiS/view) | |
-| m08 | Diagonalisation | [`08_reduction.pdf`](https://drive.google.com/file/d/17OOQMczJTXAkPMQOy9eZ1zwvNY0l-XZH/view) | |
+| m08 | Réduction | [`08_reduction.pdf`](https://drive.google.com/file/d/17OOQMczJTXAkPMQOy9eZ1zwvNY0l-XZH/view) | |
 | m09 | Isométries | [`09_isométries.pdf`](https://drive.google.com/file/d/1jFrhSAg79ad_fd9OaIJWBNY1XadPfdsE/view) | |
 | m10 | Théorème spectral | [`10_thm_spectral.pdf`](https://drive.google.com/file/d/1FkxtJ7Ke8oSSGTRylMfUtdmg2lV6p5eR/view) ; exercices corrigés : [`10_exercices_en_pyjama.pdf`](https://drive.google.com/file/d/1acvLgoLVSfZcyAcLUvLC1Ff25D5XsnQT/view) | |
 | m11 | Topologie | [`11_topologie.pdf`](https://drive.google.com/file/d/106_TznzvMQWfTlgmQs2v82fJyklhOQ2l/view) | |
@@ -31,8 +31,6 @@ Dépôt de travail de Claude (projet « Maths ») : cours rédigés (`mNN-nom/co
 | m14 | Fonctions vectorielles | [`14_fctsvect.pdf`](https://drive.google.com/file/d/1ZVQkndxw7t8QdH_3bnmMPmx4TpI9RwnW/view) | |
 | m15 | Suites de fonctions | [`15_suitesfcts.pdf`](https://drive.google.com/file/d/1Rpbro5avBJMe1nouYkZ1ZApmyAVx4VnL/view) | |
 | m16 | Séries de fonctions | [`16_seriesfcts.pdf`](https://drive.google.com/file/d/1Av5PvZvwa-oBdtJOnjjzJmFDYwBYWSoD/view) | |
-
-Remarque : le poly 08 s'appelle « réduction » et le chapitre m08 du site « Diagonalisation ».
 
 ## Organisation
 
