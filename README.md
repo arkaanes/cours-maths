@@ -37,5 +37,5 @@ Dépôt de travail de Claude (projet « Maths ») : cours rédigés (`mNN-nom/co
 - `mNN-nom/cours.md` : cours rédigé, recopie fidèle du poly (Markdown + LaTeX KaTeX), numérotation du poly, ajouts d'autres sources signalés, programme de colle en fin. Écrit au fil de l'eau, quand le chapitre est touché.
 - `colles/S<n>.md` : programmes de colle recopiés.
 - La colonne « cours.md » ci-dessus est mise à jour à chaque nouveau cours.md.
-- État au 14/12/2026 : les 16 chapitres sont recopiés (cours, exemples et exercices, dans l'ordre du poly), toutes les formules compilent avec KaTeX. Chaque cours.md finit par ses « Remarques de recopie » (coquilles relevées dans le poly). Programmes de colle : pas encore ajoutés.
+- État au 14/12/2026 : les 16 chapitres sont recopiés (cours, exemples et exercices, dans l'ordre du poly), toutes les formules compilent avec KaTeX. Chaque cours.md finit par ses « Remarques de recopie » (coquilles relevées dans le poly). Les coquilles qui touchent aux maths sont à vérifier par Sami : [coquilles-a-verifier.md](coquilles-a-verifier.md). Programmes de colle : pas encore ajoutés.
 - Les corrigés (exercices en pyjama, corrigés en bleu de certains polys) ne sont à montrer à Sami que sur demande explicite.
